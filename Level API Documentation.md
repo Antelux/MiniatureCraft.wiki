@@ -2,7 +2,7 @@
 
 ### Level.getTexture( Dimension, X, Y )
 _**Return Value:**_ BackgroundColor, ForegroundColor, TextCharacter
-Returns the top-most (currently visible) texture there is based on the given points.
+Returns the top-most * (currently visible) texture there is based on the given points.
 
 ### Level.setWorld( World )
 Sets the world for other API's to refer to when functioning.
@@ -16,7 +16,7 @@ Updates the specified area of the world by making liquids flow, grass grow, scri
 
 ### Level.convertID( ID )
 _**Return Value:**_ _Number or String_
-Takes a ID and converts it into it's string equivalent.
+Takes an ID and converts it into it's string equivalent.
 
 Level.convertID(1) Returns "Stone"
 Level.convertID("Stone") Returns 1
@@ -49,7 +49,6 @@ Returns the data of the world from the specified coordinates and dimension.
 ### Level.setOffset( X, Y )
 Sets the camera offset, affecting what part of the world the player will be seeing.
 
-
 ### Level.getOffset()
 _**Return Value:**_ _Number_, _Number_
 
@@ -74,3 +73,4 @@ This function hasn't been completed yet.
 
 ### Level.replaceIDs(originalID, newID, topLayer, startX, startY, endX, endY)
 This function hasn't been completed yet.
+***
