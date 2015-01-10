@@ -1,5 +1,3 @@
-# Level API Documentation
-
 ### Level.getTexture( Dimension, X, Y )
 _**Return Value:**_ BackgroundColor, ForegroundColor, TextCharacter
 Returns the top-most * (currently visible) texture there is based on the given points.
