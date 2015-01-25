@@ -70,6 +70,8 @@ Takes a number to set as the time in game. Can be any number between 0 and 24.
 _**Return Value:** _number_ Time
 Returns the current in game time.
 
+
+
 ## Undocumented Functions ( + Reasons )
 ### Level.chance(blockTable, totalPercent)
 This function is widely used in my world generation algorithum. However, it doesn't work at ALL how it should, and isn't recommended to be used. 
