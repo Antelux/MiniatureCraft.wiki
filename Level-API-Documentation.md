@@ -79,4 +79,7 @@ This function hasn't been completed yet.
 
 ### Level.replaceIDs(_number_ originalID, _number_ newID, _boolean_ topLayer, _number_ startX, _number_ startY, _number_ endX, _number_ endY)
 This function hasn't been completed yet.
+
+### Level.worldBase( _number_ Length, _number_ Width )
+This needs a reason.
 ***
