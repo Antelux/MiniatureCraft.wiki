@@ -10,6 +10,6 @@ Please keep in mind that this is the documentation for the future update, not wh
 * [Player API](https://github.com/DetectiveSmith/MiniatureCraft/wiki/Player-API-Documentation)
 * [Menu API](https://github.com/DetectiveSmith/MiniatureCraft/wiki/Menu-API-Documentation)
 * [Crafting API](https://github.com/DetectiveSmith/MiniatureCraft/wiki/Crafting-API-Documentation)
-* File API
-* Entity API
+* [File API](https://github.com/DetectiveSmith/MiniatureCraft/wiki/File-API-Documentation)
+* [Entity API](https://github.com/DetectiveSmith/MiniatureCraft/wiki/_new)
 
