@@ -3,3 +3,5 @@
 ### Chat.getMessages()
 
 ### Chat.setMessages(newMessages)
+
+These functions need some descriptions.
