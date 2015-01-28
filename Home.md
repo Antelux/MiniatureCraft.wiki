@@ -12,4 +12,5 @@ Please keep in mind that this is the documentation for the future update, not wh
 * [Crafting API](https://github.com/DetectiveSmith/MiniatureCraft/wiki/Crafting-API-Documentation)
 * [File API](https://github.com/DetectiveSmith/MiniatureCraft/wiki/File-API-Documentation)
 * [Entity API](https://github.com/DetectiveSmith/MiniatureCraft/wiki/_new)
+* [Chat API](https://github.com/DetectiveSmith/MiniatureCraft/wiki/Chat-API-Documentation)
 
