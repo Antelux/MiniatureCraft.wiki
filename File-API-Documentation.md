@@ -1,3 +1,5 @@
+### File.getCurrentPlayer()
+
 ### File.runScript(script)
 
 ### File.getMainDirectory()
