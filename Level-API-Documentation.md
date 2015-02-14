@@ -2,12 +2,18 @@
 _**Return Value:**_ _number_ BackgroundColor, _number_ ForegroundColor, _number_ TextCharacter
 Returns the top-most * (currently visible) texture there is based on the given points.
 
+### Level.getLightingMap()
+### Level.setTime( _number_ newTime )
+### Level.getTime()
+
 ### Level.setWorld( _table_ World )
 Sets the world for other API's to refer to when functioning.
 
 ### Level.getWorld()
 _**Return Value:**_ _table_ currentWorld
 Returns the current world being used by other APIs.
+
+### Level.getSize()
 
 ### Level.updateArea( _number_ Dimension, _number_ StartX, _number_ StartY, _number_ EndX, _number_ EndY )
 Updates the specified area of the world by making liquids flow, grass grow, scripts run, etc.
