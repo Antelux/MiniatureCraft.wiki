@@ -2,6 +2,8 @@
 Creates new player data for the specified name.
 Player.newPlayer("Player") Creates a new player named "Player" to use with the Player API.
 
+### Player.updatePlayers()
+
 ### Player.setDirection( _string_ playerName, _number_ newDirection )
 Sets the direction of a player.
 Note: _newDirection_ MUST BE a number between 1 and 4.
