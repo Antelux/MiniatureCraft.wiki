@@ -26,4 +26,8 @@
 
 ### Entity.getHeldItem(entityid)
 
+### Entity.move(entityid, moveAmount, checkForCollision)
+
+### Entity.attack(entityid, playerName)
+
 These functions need some descriptions.
