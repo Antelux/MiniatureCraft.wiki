@@ -3,6 +3,7 @@ Creates new player data for the specified name.
 Player.newPlayer("Player") Creates a new player named "Player" to use with the Player API.
 
 ### Player.updatePlayers()
+Updates players, verifying if they should exist or not.
 
 ### Player.setDirection( _string_ playerName, _number_ newDirection )
 Sets the direction of a player.
@@ -20,6 +21,10 @@ This function is used when pressing Shift in game.
 ### Player.lockedDirection( _string_ playerName )
 _**Return Value:**_ _Boolean_
 Returns true or false if the player has their direction locked or not.
+
+### Player.isAlive( _string_ playerName )
+_**Return Value:**_ _Boolean_
+Returns true or false if the player is alive or not.
 
 ### Player.setHealth( _string_ playerName, _number_ Health )
 Sets the players health to the give value. 20 is the highest, being 20 half hearts, or 10 full hearts.
