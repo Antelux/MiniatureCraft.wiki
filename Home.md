@@ -117,4 +117,4 @@ After you've done this, drop the file into your Mods folder, and run the game. Y
 
 Now, you didn't set the recipe for it. The only way to see it is by going into creative mode.
 
-This tutorial will cover adding recipes, world generation code, and more. For now, refer to [here](https://github.com/DetectiveSmith/MiniatureCraft/blob/master/Assets). Look at the different types and what variables they have. I look forward to your future mod!
+This tutorial will cover adding recipes, world generation code, and more. For now, refer to [here](https://github.com/DetectiveSmith/MiniatureCraft/blob/master/Assets) for the different types of assets and what they do. I look forward to your future mod!
