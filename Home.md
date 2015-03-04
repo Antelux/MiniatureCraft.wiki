@@ -115,6 +115,6 @@ File.addMod({"My Mod", "Tutorial", "This is an example mod.", myAssets})
 
 After you've done this, drop the file into your Mods folder, and run the game. You've just created your first mod!
 
-Now, you didn't set the recipe for it. The only way to see it is by going into creative mode.
+Now, you didn't set the recipe for it. The only way to see it is by going into creative mode, or by spawning one in (Do /help in game to see a list of commands, they're similar to the minecraft ones).
 
 This tutorial will cover adding recipes, world generation code, and more. For now, refer to [here](https://github.com/DetectiveSmith/MiniatureCraft/blob/master/Assets) for the different types of assets and what they do. I look forward to your future mod!
