@@ -9,7 +9,7 @@ Updates players, verifying if they should exist or not.
 ### Player.setDirection( _string_ playerName, _number_ newDirection )
 Sets the direction of a player.
 
-Note: _newDirection_ MUST BE a number between 1 and 4.
+Note: _newDirection_ **MUST BE** a number between 1 and 4.
 
 1 = North, 2 = East, 3 = South, 4 = West.
 
