@@ -11,7 +11,7 @@ Sets the direction of a player.
 
 Note: _newDirection_ **MUST BE** a number between 1 and 4.
 
-1 = North, 2 = East, 3 = South, 4 = West.
+1 = North (Up), 2 = East (Right), 3 = South (Down), 4 = West (Left).
 
 ### Player.getDirection( _string_ playerName )
 _**Return Value:**_ _number_
