@@ -1,5 +1,6 @@
 ### Level.getTexture( _number_ Dimension, _number_ X, _number_ Y )
 _**Return Value:**_ _number_ BackgroundColor, _number_ ForegroundColor, _number_ TextCharacter
+
 Returns the top-most * (currently visible) texture there is based on the given points.
 
 ### Level.getLightingMap()
