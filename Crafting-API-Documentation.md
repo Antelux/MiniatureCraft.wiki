@@ -17,5 +17,7 @@ Sets a new recipe for a crafting table. The ID specified is which crafting table
 Examples:
 
 Crafting.setCraftingTable(13, "CRAFTING", 2, 4, 18, 14)
+
 Crafting.setRecipe(13, 100, 1, {2, 2, 226, 1}) -- Wooden Sword
+
 Crafting.setRecipe(13, 105, 1, {1, 2, 226, 1}) -- Stone Sword
