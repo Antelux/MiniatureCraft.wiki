@@ -4,6 +4,7 @@ The arguments passed to the function will be a table of events. ( i.e. {os.pullE
 
 ### Menu.getInterface( _string_ interfaceName )
 _**Return Value:**_ _function_ interface
+
 Returns an interface, which is ran by passing a table of events to it.
 Crafting = Menu.getInterface("Crafting")
 Crafting({os.pullEvent})
