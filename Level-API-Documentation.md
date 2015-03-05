@@ -26,6 +26,7 @@ _**Return Value:**_ _number or string_ ID
 Takes an ID and converts it into it's string equivalent.
 
 Level.convertID(1) Returns "Stone"
+
 Level.convertID("Stone") Returns 1
 
 ### Level.checkForCollision( _number_ Dimension, _number_ X, _number_ Y )
