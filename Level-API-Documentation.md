@@ -12,6 +12,7 @@ Sets the world for other API's to refer to when functioning.
 
 ### Level.getWorld()
 _**Return Value:**_ _table_ currentWorld
+
 Returns the current world being used by other APIs.
 
 ### Level.getSize()
@@ -21,6 +22,7 @@ Updates the specified area of the world by making liquids flow, grass grow, scri
 
 ### Level.convertID( _number or string_ ID )
 _**Return Value:**_ _number or string_ ID
+
 Takes an ID and converts it into it's string equivalent.
 
 Level.convertID(1) Returns "Stone"
@@ -28,6 +30,7 @@ Level.convertID("Stone") Returns 1
 
 ### Level.checkForCollision( _number_ Dimension, _number_ X, _number_ Y )
 _**Return Value:**_ _Boolean_
+
 Checks if there is a block obstructing a player or entity from going over given coordinates.
 
 ### Level.setData( _number_ Dimension, _number_ X, _number_ Y, _table_ newData )
@@ -54,20 +57,23 @@ Returns the data of the world from the specified coordinates and dimension.
 Sets the camera offset, affecting what part of the world the player will be seeing.
 
 ### Level.getOffset()
-_**Return Value:**_ _number_ X, _number_ Y
+_**Return Value:**_ _number_ OffsetX, _number_ OffsetY
 
 Returns the current offset of the camera.
 
 ### Level.generateWorld( _table_ WorldBase )
 _**Return Value:**_ _table_ World
+
 Generates a new world, just like the ones used in the game. It uses a premade world created by the function Level.newWorld()
 
 ### Level.newWorld( _number_ Length, _number_ Width )
 _**Return Value:** _Table_ WorldBase
+
 Using this function will create a table for the function level.generateWorld() to use later.
 
 ### Level.getLightingMap()
 _**Return Value:** _Table_ lightingMap
+
 Returns the lighting map, used to tell the game where there is and isn't light.
 
 ### Level.setTime( _number_ Time )
@@ -75,6 +81,7 @@ Takes a number to set as the time in game. Can be any number between 0 and 24.
 
 ### Level.getTime()
 _**Return Value:** _number_ Time
+
 Returns the current in game time.
 
 
