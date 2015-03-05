@@ -53,7 +53,7 @@ Sets the current player's coordinates. Instead of using numbers, strings can als
 
 Player.setCoordinates("Player", 5, 3) Sets player "Player"'s coordinates to X: 5, Y: 3.
 
-Player.setCoordinates("Player", "add1", "sub3") Adds 1 to player "Player"'s Y coordinate, and subtracts 3 from their Y coordinate.
+Player.setCoordinates("Player", "add1", "sub3") Adds 1 to player "Player"'s X coordinate, and subtracts 3 from their Y coordinate.
 
 ### Player.getCoordinates( _string_ playerName)
 _**Return Value:**_ _number_ X, _number_ Y
