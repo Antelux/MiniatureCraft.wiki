@@ -3,7 +3,7 @@
 Here, you can find the full documentation for the game's multiple APIs.
 Don't be afraid to poke around!
 
-### API Documentation 
+## API Documentation 
 * [Level API](https://github.com/DetectiveSmith/MiniatureCraft/wiki/Level-API-Documentation)
 * [Player API](https://github.com/DetectiveSmith/MiniatureCraft/wiki/Player-API-Documentation)
 * [Menu API](https://github.com/DetectiveSmith/MiniatureCraft/wiki/Menu-API-Documentation)
@@ -12,10 +12,10 @@ Don't be afraid to poke around!
 * [Entity API](https://github.com/DetectiveSmith/MiniatureCraft/wiki/_new)
 * [Chat API](https://github.com/DetectiveSmith/MiniatureCraft/wiki/Chat-API-Documentation)
 
-### Making Our First Mod (Incomplete Tutorial)
+## Making Our First Mod (Incomplete Tutorial)
 Assuming you've checked out the above APIs, and are familiar with their functions, you can begin to create your first mod!
 
-## Adding in Assets.
+### Adding in Assets.
 Now, we're going to create a table. You can name it anything. I'll name mine "myAssets".
 
 ```lua
@@ -139,7 +139,7 @@ After you've done this, drop the file into your Mods folder, and run the game. Y
 
 Now, you didn't set the recipe for it. The only way to see it is by going into creative mode, or by spawning one in (Do /help in game to see a list of commands, they're similar to the minecraft ones). 
 
-## Adding in Recipes.
+### Adding in Recipes.
 Alright, you've checked out your awesome asset. Now, you want to make it craftable. This is rather easy to do.
 We'll be using the function `Crafting.setRecipe(ID, Output, outputAmount, Input)`
 
@@ -166,7 +166,7 @@ File.addMod({"My Mod", "Tutorial", "This is an example mod.", myAssets})
 Crafting.setRecipe(14, 501, 5, {1, 3, 2, 3})
 ```
 
-## Adding in your own crafting table.
+### Adding in your own crafting table.
 Before I begin, please note that the term "crafting table" in the way I use it refers to any asset that is used for crafting or creating new blocks and items, not that actual thing.
 
 Now, it's awesome making our bricks at a furnace. It's even more awesome to make it at our own magical furnace.
@@ -213,9 +213,9 @@ Crafting.setRecipe(502, 501, 5, {1, 3, 2, 3})
 
 Awesome! Your on your way of making a great mod.
 
-## Adding our own world generation code.
-## Creating an interface.
-## Adding a lua script to our asset.
+### Adding our own world generation code.
+### Creating an interface.
+### Adding a lua script to our asset.
 
 
 
