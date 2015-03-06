@@ -117,13 +117,9 @@ myAssets = {
 
 Awesome! You finished making your first asset. Now we need the game to load it. We do this by using the function `File.addMod()`. This function takes a table. Lets see what it accepts. 
 
-`File.addMod({Name, Author, Info, Assets})`
-"Name" should be a string, and is the name of our mod. This is optional.
-"Author" should be a string, and it's your name! This is optional.
-"Info" should be a string, and it's a description of your mod. This is optional.
-"Assets" is the table of our assets. This is required.
-
-Lets fill in the function to suit our needs.
+`File.addMod({_string _Name, _string _Author, _string _Info, _table _Assets})`
+The Assets table is the only one of these arguments that are required.
+Lets fill in the arguments to suit our needs.
 
 ```lua
 File.addMod({"My Mod", "Tutorial", "This is an example mod.", myAssets})
@@ -141,6 +137,89 @@ File.addMod({"My Mod", "Tutorial", "This is an example mod.", myAssets})
 
 After you've done this, drop the file into your Mods folder, and run the game. You've just created your first mod!
 
-Now, you didn't set the recipe for it. The only way to see it is by going into creative mode, or by spawning one in (Do /help in game to see a list of commands, they're similar to the minecraft ones).
+Now, you didn't set the recipe for it. The only way to see it is by going into creative mode, or by spawning one in (Do /help in game to see a list of commands, they're similar to the minecraft ones). 
 
-This tutorial will cover adding recipes, world generation code, and more. For now, refer to [here](https://github.com/DetectiveSmith/MiniatureCraft/blob/master/Assets) for the different types of assets and what they do. I look forward to your future mod!
+## Adding in Recipes.
+Alright, you've checked out your awesome asset. Now, you want to make it craftable. This is rather easy to do.
+We'll be using the function `Crafting.setRecipe(_number _ID, _number _Output, _number _outputAmount, _table _Input)'
+
+The "ID" is the asset ID of the crafting table we'll be referring to. We want to make our brick at a furnace, so we'll be using the ID 14.
+
+The "Output" is the asset ID of what the player will get after using the required materials. In this case, we'll use the ID 501, the ID of our block.
+
+The "outputAmount" is how many of "Output" we'll get. Lets say we want to get 5 bricks back.
+
+The "Input" is a table. It's formatted in the same way our drop table is. In case you forgot, it's '{ID, amount, ID, amount, ID, ...}'. Lets say we want to create our bricks by using one stone and one wood. The IDs of stone and wood are one and two respectively. Lets also say it'll take three of each in order to make said bricks. The input table would look like '{1, 3, 2, 3}'.
+
+All together now, our function should look like 'Crafting.setRecipe(14, 501, 5, {1, 3, 2, 3})'.
+
+After that, slap that function right at the end of your previous mod. Make a furnace and, surprise surprise, you can create your magical bricks now!
+
+This is what your code should look like at this point.
+
+```lua
+myAssets = {
+  [501] = {name = "MyBlock", health = 10, drop = {501, 2}, type = "block", toolNeeded = "axe", texture = {colors.red, colors.white, "#", colors.blue, colors.white, "#"}}
+}
+
+File.addMod({"My Mod", "Tutorial", "This is an example mod.", myAssets})
+Crafting.setRecipe(14, 501, 5, {1, 3, 2, 3})
+```
+
+## Adding in your own crafting table.
+Before I begin, please note that the term "crafting table" in the way I use it refers to any asset that is used for crafting or creating new blocks and items, not that actual thing.
+
+Now, it's awesome making our bricks at a furnace. It's even more awesome to make it at our own magical furnace.
+First, we'll need to create a new asset. Using what we've learned from earlier, we can do this easily.
+
+```lua
+[502] = {name = "Magical Furnace", health = 4, drop = {502, 1}, type = "block", toolNeeded = "pickaxe", texture = {colors.orange, colors.red, "U", colors.yellow, colors.orange, "U", colors.red, colors.yellow, "U"}}
+```
+
+Now that we've made our asset, we need to use a function called 'Crafting.setCraftingTable(_number _ID, _string _ Name, _number _X, _number _Y, _number _Width, _number _Height)'
+
+The "ID" refers to the asset that will act as a crafting table. In this case, we'll use our magical furnace, and the ID 502.
+
+The "Name" refers to the little name that shows up on the top left corner of the menu when we interact with our crafting table. The name _doesn't_ have to be the same name as the asset we're using for the crafting table. For now, lets name it "M. Furnace" (Magical Furnace).
+
+As far as the "X," "Y," "Width," and "Height" go, we'll be using variables already chosen for us, it being 2, 4, 18, 14. This is because these four arguments are more than likely going to be removed, with the said variables being hard coded in. 
+
+Lets look at our completed function.
+
+'Crafting.setCraftingTable(502, "M. Furnace", 2, 4, 18, 14)'
+
+Great! Now, our crafting table won't be any good if we can't even make it. Using earlier knowledge, lets set a recipe to make one of these when we use four stone at a Crafting Table (The actual in-game one).
+
+'Crafting.setRecipe(14, 502, 1, {1, 4})'
+
+Lets also change our earlier brick recipe so it can be created at our Magical Furnace.
+
+'Crafting.setRecipe(502, 501, 5, {1, 3, 2, 3})'
+
+And, for the final product:
+
+```lua
+myAssets = {
+  [501] = {name = "MyBlock", health = 10, drop = {501, 2}, type = "block", toolNeeded = "axe", texture = {colors.red, colors.white, "#", colors.blue, colors.white, "#"}},
+  [502] = {name = "Magical Furnace", health = 4, drop = {502, 1}, type = "block", toolNeeded = "pickaxe", texture = {colors.orange, colors.red, "U", colors.yellow, colors.orange, "U", colors.red, colors.yellow, "U"}}
+}
+
+File.addMod({"My Mod", "Tutorial", "This is an example mod.", myAssets})
+
+Crafting.setCraftingTable(502, "M. Furnace", 2, 4, 18, 14)
+Crafting.setRecipe(14, 502, 1, {1, 4})
+Crafting.setRecipe(502, 501, 5, {1, 3, 2, 3})
+```
+
+Awesome! Your on your way of making a great mod.
+
+## Adding our own world generation code.
+
+## Creating an interface.
+
+## Adding a lua script to our asset.
+
+
+
+
+This tutorial will cover world generation code, interfaces, and more. For now, refer to [here](https://github.com/DetectiveSmith/MiniatureCraft/blob/master/Assets) for the different types of assets and what they do. I look forward to your future mod!
