@@ -186,15 +186,15 @@ As far as the "X," "Y," "Width," and "Height" go, we'll be using variables alrea
 
 Lets look at our completed function.
 
-'Crafting.setCraftingTable(502, "M. Furnace", 2, 4, 18, 14)'
+`Crafting.setCraftingTable(502, "M. Furnace", 2, 4, 18, 14)`
 
 Great! Now, our crafting table won't be any good if we can't even make it. Using earlier knowledge, lets set a recipe to make one of these when we use four stone at a Crafting Table (The actual in-game one).
 
-'Crafting.setRecipe(14, 502, 1, {1, 4})'
+`Crafting.setRecipe(14, 502, 1, {1, 4})`
 
 Lets also change our earlier brick recipe so it can be created at our Magical Furnace.
 
-'Crafting.setRecipe(502, 501, 5, {1, 3, 2, 3})'
+`Crafting.setRecipe(502, 501, 5, {1, 3, 2, 3})`
 
 And, for the final product:
 
@@ -214,9 +214,7 @@ Crafting.setRecipe(502, 501, 5, {1, 3, 2, 3})
 Awesome! Your on your way of making a great mod.
 
 ## Adding our own world generation code.
-
 ## Creating an interface.
-
 ## Adding a lua script to our asset.
 
 
