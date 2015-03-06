@@ -141,17 +141,17 @@ Now, you didn't set the recipe for it. The only way to see it is by going into c
 
 ## Adding in Recipes.
 Alright, you've checked out your awesome asset. Now, you want to make it craftable. This is rather easy to do.
-We'll be using the function `Crafting.setRecipe(_number _ID, _number _Output, _number _outputAmount, _table _Input)'
+We'll be using the function `Crafting.setRecipe(ID, Output, outputAmount, Input)`
 
-The "ID" is the asset ID of the crafting table we'll be referring to. We want to make our brick at a furnace, so we'll be using the ID 14.
+The "ID" (Number) is the asset ID of the crafting table we'll be referring to. We want to make our brick at a furnace, so we'll be using the ID 14.
 
-The "Output" is the asset ID of what the player will get after using the required materials. In this case, we'll use the ID 501, the ID of our block.
+The "Output" (Number) is the asset ID of what the player will get after using the required materials. In this case, we'll use the ID 501, the ID of our block.
 
-The "outputAmount" is how many of "Output" we'll get. Lets say we want to get 5 bricks back.
+The "outputAmount" (Number) is how many of "Output" we'll get. Lets say we want to get 5 bricks back.
 
-The "Input" is a table. It's formatted in the same way our drop table is. In case you forgot, it's '{ID, amount, ID, amount, ID, ...}'. Lets say we want to create our bricks by using one stone and one wood. The IDs of stone and wood are one and two respectively. Lets also say it'll take three of each in order to make said bricks. The input table would look like '{1, 3, 2, 3}'.
+The "Input" is a table. It's formatted in the same way our drop table is. In case you forgot, it's `{ID, amount, ID, amount, ID, ...}`. Lets say we want to create our bricks by using one stone and one wood. The IDs of stone and wood are one and two respectively. Lets also say it'll take three of each in order to make said bricks. The input table would look like `{1, 3, 2, 3}`.
 
-All together now, our function should look like 'Crafting.setRecipe(14, 501, 5, {1, 3, 2, 3})'.
+All together now, our function should look like `Crafting.setRecipe(14, 501, 5, {1, 3, 2, 3})`
 
 After that, slap that function right at the end of your previous mod. Make a furnace and, surprise surprise, you can create your magical bricks now!
 
@@ -176,11 +176,11 @@ First, we'll need to create a new asset. Using what we've learned from earlier, 
 [502] = {name = "Magical Furnace", health = 4, drop = {502, 1}, type = "block", toolNeeded = "pickaxe", texture = {colors.orange, colors.red, "U", colors.yellow, colors.orange, "U", colors.red, colors.yellow, "U"}}
 ```
 
-Now that we've made our asset, we need to use a function called `Crafting.setCraftingTable(_number _ID, _string _ Name, _number _X, _number _Y, _number _Width, _number _Height)`
+Now that we've made our asset, we need to use a function called `Crafting.setCraftingTable(ID, Name, X, Y, Width, Height)`
 
-The "ID" refers to the asset that will act as a crafting table. In this case, we'll use our magical furnace, and the ID 502.
+The "ID" (Number) refers to the asset that will act as a crafting table. In this case, we'll use our magical furnace, and the ID 502.
 
-The "Name" refers to the little name that shows up on the top left corner of the menu when we interact with our crafting table. The name _doesn't_ have to be the same name as the asset we're using for the crafting table. For now, lets name it "M. Furnace" (Magical Furnace).
+The "Name" (String) refers to the little name that shows up on the top left corner of the menu when we interact with our crafting table. The name _doesn't_ have to be the same name as the asset we're using for the crafting table. For now, lets name it "M. Furnace" (Magical Furnace).
 
 As far as the "X," "Y," "Width," and "Height" go, we'll be using variables already chosen for us, it being 2, 4, 18, 14. This is because these four arguments are more than likely going to be removed, with the said variables being hard coded in. 
 
