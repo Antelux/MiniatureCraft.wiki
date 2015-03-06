@@ -176,7 +176,7 @@ First, we'll need to create a new asset. Using what we've learned from earlier, 
 [502] = {name = "Magical Furnace", health = 4, drop = {502, 1}, type = "block", toolNeeded = "pickaxe", texture = {colors.orange, colors.red, "U", colors.yellow, colors.orange, "U", colors.red, colors.yellow, "U"}}
 ```
 
-Now that we've made our asset, we need to use a function called 'Crafting.setCraftingTable(_number _ID, _string _ Name, _number _X, _number _Y, _number _Width, _number _Height)'
+Now that we've made our asset, we need to use a function called `Crafting.setCraftingTable(_number _ID, _string _ Name, _number _X, _number _Y, _number _Width, _number _Height)`
 
 The "ID" refers to the asset that will act as a crafting table. In this case, we'll use our magical furnace, and the ID 502.
 
