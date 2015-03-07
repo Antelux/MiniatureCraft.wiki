@@ -214,72 +214,75 @@ Crafting.setRecipe(502, 501, 5, {1, 3, 2, 3})
 Awesome! Your on your way of making a great mod.
 
 ### Adding our own world generation code.
+
 ### Creating an interface.
-Interfaces are how a player interacts with a block.You can make chests,doors and a lot of other interactive blocks.
+Interfaces are usually used for putting in your own menu, but they can also be used to interact with a block. You can make chests, doors and a lot of other interactive blocks.
 
 Creating an interface is pretty simple.To start off, lets create a block and make a recipe for it:
 ```lua
-myAssets =
-{
-[500] = {name = "Interface Block",health = 10,drop = {500, 1}, type = "block", toolNeeded = "axe", texture = {none, colors.red, "I", none, colors.white, "I"}}
+myAssets = {
+  [500] = {name = "Interface Block",health = 10,drop = {500, 1}, type = "block", toolNeeded = "axe", texture = {none, colors.red, "I", none, colors.white, "I"}}
 }
 
-Crafting.setRecipe(13,500,1,{68,1})
+Crafting.setRecipe(13, 500, 1, {68, 1})
 ```
+
 Do not forget to add your mod to the game:
+
 ```lua
-myAssets =
-{
-[500] = {name = "Interface Block",health = 10,drop = {500, 1}, type = "block", toolNeeded = "axe", texture = {none, colors.red, "I", none, colors.white, "I"}}
+myAssets = {
+  [500] = {name = "Interface Block", health = 10,drop = {500, 1}, type = "block", toolNeeded = "axe", texture = {none, colors.red, "I", none, colors.white, "I"}}
 }
 
 File.addMod({name = "My Mod", author = "Tutorial", info = "This is an example mod.", assets = myAssets})
 
-Crafting.setRecipe(13,500,1,{68,1})
+Crafting.setRecipe(13, 500, 1, {68, 1})
 ```
-Right now the block is not an interface block.To make it do something when used you have to give it an interface. You can make an interface using the Menu.newInterface method, it takes 2 arguments: The interface's name and a function.Lets add that to our code:
+
+Right now, our block doesn't have any interface tied to it. To give it one, we'll use the function 'Menu.newInterface()'. It takes 2 arguments: The interface's name and a function. Lets add that to our code:
+
 ```lua
---Interfaces can have 2 arguments: the first are events,the second is the player.
-function myInterfaceFunc(eventData,player)
+-- Interfaces are given two arguments: the first one is a table of events, the second is the name of the player who is using the interface.
+function myInterfaceFunc(eventData, player)
 end
 
-Menu.newInterface("MyInterfaceName", myInterfaceFunc)
---This will create a new interface
-
-myAssets =
-{
-[500] = {name = "Interface Block",health = 10,interface = "MyInterfaceName",drop = {500, 1}, type = "block", toolNeeded = "axe", texture = {none, colors.red, "I", none, colors.white, "I"}} 
-}
-
---Add the interface to the block.
-
-File.addMod({name = "My Mod", author = "Tutorial", info = "This is an example mod.", assets = myAssets})
-
-Crafting.setRecipe(13,500,1,{68,1})
-``` 
-Right now, the interface does nothing.You can do whatever you want in the interface's function.To close it you have to add:```return true``` somewhere in your function.Here is an example:
-```lua
-function myInterfaceFunc(eventData,player)
-
-if eventData[1] == "key" then --This will check if the event is a key press event.
-     if(eventData[2] == 60) then -- This will check if the key pressed is F2.
-       return true --This will close the interface.
-     end
- end
-end
-
+-- This will create a new interface. The name is used when referring to the interface to grab it's function.
 Menu.newInterface("MyInterfaceName", myInterfaceFunc)
 
-myAssets =
-{
-[500] = {name = "Interface Block",health = 10,interface = "MyInterfaceName",drop = {500, 1}, type = "block", toolNeeded = "axe", texture = {none, colors.red, "I", none, colors.white, "I"}} 
+-- In our earlier asset, we put in something called "interface". Here, you'll put in the name of the interface you wish to use. In our case, we'll do 'interface = "MyInterfaceName".'
+myAssets = {
+  [500] = {name = "Interface Block", health = 10, interface = "MyInterfaceName", drop = {500, 1}, type = "block", toolNeeded = "axe", texture = {none, colors.red, "I", none, colors.white, "I"}} 
 }
 
 File.addMod({name = "My Mod", author = "Tutorial", info = "This is an example mod.", assets = myAssets})
 
-Crafting.setRecipe(13,500,1,{68,1})
+Crafting.setRecipe(13, 500, 1, {68, 1})
 ``` 
-And that is how you add an interface to a block.
+
+Right now, the interface does nothing. You can do whatever you want in the interface's function. To close it you have to add: `return true` somewhere in your function. Here is an example:
+
+```lua
+function myInterfaceFunc(eventData, player)
+  if eventData[1] == "key" then -- The only events a menu can get currently are: Any mouse events, "char" events, and "key" events.
+    if(eventData[2] == 60) then -- This will check if the key pressed is F2.
+      return true -- This will close the interface.
+    end
+  end
+end
+
+Menu.newInterface("MyInterfaceName", myInterfaceFunc)
+
+myAssets = {
+  [500] = {name = "Interface Block", health = 10, interface = "MyInterfaceName", drop = {500, 1}, type = "block", toolNeeded = "axe", texture = {none, colors.red, "I", none, colors.white, "I"}} 
+}
+
+File.addMod({name = "My Mod", author = "Tutorial", info = "This is an example mod.", assets = myAssets})
+
+Crafting.setRecipe(13, 500, 1, {68, 1})
+``` 
+
+There you go! Check out [this](https://github.com/DetectiveSmith/MiniatureCraft/blob/master/API/Menu) if you want some more examples on interfaces found in game.
+
 ### Adding a lua script to our asset.
 
 
