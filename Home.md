@@ -264,7 +264,7 @@ Right now, the interface does nothing. You can do whatever you want in the inter
 ```lua
 function myInterfaceFunc(eventData, player)
   if eventData[1] == "key" then -- The only events an interface can get currently are: Any mouse events, "char" events, and "key" events. This particular line is checking for a "key" event.
-    if(eventData[2] == 60) then -- This will check if the key pressed is F2.
+    if eventData[2] == 60 then -- This will check if the key pressed is F2.
       return true -- This will close the interface.
     end
   end
