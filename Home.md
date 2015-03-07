@@ -249,7 +249,7 @@ end
 -- This will create a new interface. The name is used when referring to the interface to grab it's function.
 Menu.newInterface("MyInterfaceName", myInterfaceFunc)
 
--- In our earlier asset, we put in something called "interface". Here, you'll put in the name of the interface you wish to use. In our case, we'll do 'interface = "MyInterfaceName".'
+-- Using our earlier asset, we're going to put in something called "interface". Here, you'll put in the name of the interface you wish to use. In our case, we'll do 'interface = "MyInterfaceName".'
 myAssets = {
   [500] = {name = "Interface Block", health = 10, interface = "MyInterfaceName", drop = {500, 1}, type = "block", toolNeeded = "axe", texture = {none, colors.red, "I", none, colors.white, "I"}} 
 }
