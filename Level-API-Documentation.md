@@ -4,7 +4,7 @@ _**Return Value:**_ _number_ BackgroundColor, _number_ ForegroundColor, _number_
 Returns the top-most (currently visible) texture there is based on the given coordinates.
 
 ### Level.getLightingMap()
-_**Return Value:** _table_ lightingMap
+_**Return Value:**_ _table_ lightingMap
 
 Returns the lighting map, used to tell the game where there is and isn't light.
 
@@ -12,7 +12,7 @@ Returns the lighting map, used to tell the game where there is and isn't light.
 Takes a number to set as the time in game. Can be any number between 0 and 24.
 
 ### Level.getTime()
-_**Return Value:** _number_ Time
+_**Return Value:**_ _number_ Time
 
 ### Level.setWorld( _table_ World )
 Sets the world for other API's to refer to when functioning.
