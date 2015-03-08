@@ -86,7 +86,7 @@ _**Return Value:**_ _table_ World
 Generates a new world, just like the ones used in the game. It uses a premade world created by the function Level.newWorld()
 
 ### Level.newWorld( _number_ Length, _number_ Width )
-_**Return Value:** _Table_ WorldBase
+_**Return Value:**_ _table_ WorldBase
 
 Using this function will create a table for the function level.generateWorld() to use later.
 
