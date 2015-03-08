@@ -4,7 +4,7 @@ _**Return Value:**_ _number_ BackgroundColor, _number_ ForegroundColor, _number_
 Returns the top-most (currently visible) texture there is based on the given coordinates.
 
 ### Level.getLightingMap()
-_**Return Value:** _Table_ lightingMap
+_**Return Value:** _table_ lightingMap
 
 Returns the lighting map, used to tell the game where there is and isn't light.
 
