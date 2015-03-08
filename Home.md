@@ -259,7 +259,7 @@ File.addMod({name = "My Mod", author = "Tutorial", info = "This is an example mo
 Crafting.setRecipe(13, 500, 1, {68, 1})
 ``` 
 
-Right now, the interface does nothing. You can do whatever you want in the interface's function. To close it you have to add: `return true` somewhere in your function. Here is an example:
+Right now, the interface does nothing. You can do whatever you want in the interface's function. To close it you have to add `return true` somewhere in your function. Here is an example:
 
 ```lua
 function myInterfaceFunc(eventData, player)
