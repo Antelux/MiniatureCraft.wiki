@@ -30,7 +30,7 @@ Returns true or false if the player has their direction locked or not.
 ### Player.isAlive( _string_ playerName )
 _**Return Value:**_ _Boolean_
 
-Returns true or false if the player is alive or not.
+Returns true or false whether the player is alive or not.
 
 ### Player.setHealth( _string_ playerName, _number_ Health )
 Sets the players health to the give value. 20 is the highest, being 20 half hearts, or 10 full hearts.
@@ -39,6 +39,12 @@ Sets the players health to the give value. 20 is the highest, being 20 half hear
 _**Return Value:**_ _number_ Health
 
 Gets the current player's health, a number between 0 and 20.
+
+### Player.hurt( _string_ playerName, _number_ damageAmount ) 
+Hurts the player with _damageAmount_ of damage.
+
+### Player.heal( _string_ playerName, _number_ healAmount ) 
+Heals the player with _healAmount_ of health.
 
 ### Player.setEnergy( _string_ playerName, _number_ Energy)
 Sets the players energy to the give value. 20 is the highest.
