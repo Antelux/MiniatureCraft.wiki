@@ -1,11 +1,18 @@
 ### Level.getTexture( _number_ Dimension, _number_ X, _number_ Y )
 _**Return Value:**_ _number_ BackgroundColor, _number_ ForegroundColor, _number_ TextCharacter
 
-Returns the top-most * (currently visible) texture there is based on the given points.
+Returns the top-most (currently visible) texture there is based on the given coordinates.
 
 ### Level.getLightingMap()
-### Level.setTime( _number_ newTime )
+_**Return Value:** _Table_ lightingMap
+
+Returns the lighting map, used to tell the game where there is and isn't light.
+
+### Level.setTime( _number_ Time )
+Takes a number to set as the time in game. Can be any number between 0 and 24.
+
 ### Level.getTime()
+_**Return Value:** _number_ Time
 
 ### Level.setWorld( _table_ World )
 Sets the world for other API's to refer to when functioning.
@@ -16,6 +23,17 @@ _**Return Value:**_ _table_ currentWorld
 Returns the current world being used by other APIs.
 
 ### Level.getSize()
+_**Return Value:**_ _number_ worldWidth, _number_ worldHeight
+
+Returns the width and height of the world.
+
+### Level.setSpawnPoint( _table_ newSpawn )
+Sets the spawn point of the world where players will respawn at. _newSpawn _ should be in the format '{x, y}'.
+
+### Level.getSpawnPoint()
+_**Return Value:**_ _table_ spawnPoint
+
+Returns a table value of the current spawnPoint in the format '{x, y}'.
 
 ### Level.updateArea( _number_ Dimension, _number_ StartX, _number_ StartY, _number_ EndX, _number_ EndY )
 Updates the specified area of the world by making liquids flow, grass grow, scripts run, etc.
@@ -25,9 +43,9 @@ _**Return Value:**_ _number or string_ ID
 
 Takes an ID and converts it into it's string equivalent.
 
-Level.convertID(1) Returns "Stone"
+'Level.convertID(1)' Returns "Stone"
 
-Level.convertID("Stone") Returns 1
+'Level.convertID("Stone")' Returns 1
 
 ### Level.checkForCollision( _number_ Dimension, _number_ X, _number_ Y )
 _**Return Value:**_ _Boolean_
@@ -72,16 +90,6 @@ _**Return Value:** _Table_ WorldBase
 
 Using this function will create a table for the function level.generateWorld() to use later.
 
-### Level.getLightingMap()
-_**Return Value:** _Table_ lightingMap
-
-Returns the lighting map, used to tell the game where there is and isn't light.
-
-### Level.setTime( _number_ Time )
-Takes a number to set as the time in game. Can be any number between 0 and 24.
-
-### Level.getTime()
-_**Return Value:** _number_ Time
 
 Returns the current in game time.
 
