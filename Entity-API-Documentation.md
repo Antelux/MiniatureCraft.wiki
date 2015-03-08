@@ -1,4 +1,5 @@
 ### Entity.updateEntities()
+Updates all entities, checking if they should still exist or not.
 
 ### Entity.getEntities()
 _**Return Value:**_ _table_ playerData
