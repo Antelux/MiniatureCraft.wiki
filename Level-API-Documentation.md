@@ -3,6 +3,22 @@ _**Return Value:**_ _number_ BackgroundColor, _number_ ForegroundColor, _number_
 
 Returns the top-most (currently visible) texture there is based on the given coordinates.
 
+### Level.setInGame( _boolean_ )
+Sets whether or not the user is in game.
+
+### Level.isInGame()
+_**Return Value:**_ _boolean_
+
+Returns _true_ if the user is currently in game. _false_ otherwise.
+
+### Level.setSingleplayer( _boolean_ )
+Sets whether or not the game is in single player mode.
+
+### Level.isSingleplayer()
+_**Return Value:**_ _boolean_
+
+Returns _true_ if the user is playing in singleplayer. _false_ otherwise.
+
 ### Level.getLightingMap()
 _**Return Value:**_ _table_ lightingMap
 
