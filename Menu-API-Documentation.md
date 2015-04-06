@@ -1,3 +1,7 @@
+### Menu.drawMenuBox()
+
+### Menu.Write()
+
 ### Menu.newInterface( _string_ interfaceName, _function_ newInterface)
 Creates a new interface for blocks and other stuff to have.
 The arguments passed to the function will be a table of events. ( i.e. {os.pullEvent()} )
